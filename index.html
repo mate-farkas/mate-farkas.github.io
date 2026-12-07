@@ -137,6 +137,8 @@
       font-weight: 600;
     }
 
+    .hero-secondary-links { display: flex; align-items: center; gap: inherit; }
+
     .primary-link {
       display: inline-block;
       padding: .66rem 1.06rem;
@@ -268,6 +270,11 @@
       .wordmark { padding-block: .35rem; }
       .hero { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; padding-top: 2.75rem; }
       .hero h1 { font-size: clamp(2.8rem, 11vw, 4.7rem); }
+      .hero-links {
+        column-gap: clamp(.5rem, 2.5vw, 1.55rem);
+        font-size: clamp(.875rem, 4vw, .94rem);
+      }
+      .hero-links .primary-link { padding-inline: clamp(.5rem, 2.5vw, 1.06rem); }
       .portrait { width: min(90% - 1rem, 20rem); }
       .paper { grid-template-columns: minmax(0, 1fr); gap: .28rem; }
       .paper-links { margin-top: .23rem; }
@@ -306,8 +313,10 @@
         <p class="intro">I work on fundamental quantum phenomena, their mathematical characterisation and their use in quantum information processing.</p>
         <div class="hero-links">
           <a class="primary-link" href="https://scholar.google.pl/citations?user=j0HpcLUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://www.york.ac.uk/maths/people/mate-farkas/" target="_blank" rel="noopener">University profile</a>
-          <a href="cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <span class="hero-secondary-links">
+            <a href="https://www.york.ac.uk/maths/people/mate-farkas/" target="_blank" rel="noopener">University profile</a>
+            <a href="cv.pdf" target="_blank" rel="noopener">CV</a>
+          </span>
         </div>
       </div>
       <figure class="portrait">
